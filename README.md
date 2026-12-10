@@ -6,7 +6,7 @@ API REST para gerenciamento de fila de atendimento clínico, desenvolvida em Nod
 
 O sistema simula a fila de atendimento de uma unidade de saúde: cada paciente é cadastrado com seus dados e nível de prioridade, entra na fila e tem seu status acompanhado até o atendimento ser finalizado. O tempo de espera de cada paciente é calculado automaticamente a partir do horário de cadastro.
 
-O backend foi desenvolvido por mim de forma independente (API REST, banco de dados, regras de validação e testes). A integração com Docker foi feita em parceria com [Guilherme França Fernandes](https://github.com/GuilFranca), responsável pela parte de frontend do grupo.
+Este repositório contém apenas o **backend** (API REST), desenvolvido por mim de forma independente (banco de dados, regras de validação e testes), com integração de Docker feita em parceria com [Guilherme França Fernandes](https://github.com/GuilFranca). O **front-end** do projeto foi desenvolvido por ele em um repositório separado: [SistemaTriagemFront-IESB](https://github.com/GuilFranca/SistemaTriagemFront-IESB) (React + TypeScript + Vite, consumindo esta API).
 
 ## Funcionalidades
 
@@ -68,5 +68,5 @@ Cobrem os cinco endpoints da API: health check, criação, listagem, atualizaç�
 
 ## Equipe
 
-- **Ana Carolina Rosendo** — Backend / API REST
-- **Guilherme França Fernandes** — Frontend / integração com Docker
+- **Ana Carolina Rosendo** — Backend / API REST (este repositório)
+- **Guilherme França Fernandes** — [Front-end](https://github.com/GuilFranca/SistemaTriagemFront-IESB) / integração com Docker
